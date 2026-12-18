@@ -1,0 +1,3330 @@
+{
+  "today": "2026-11-20",
+  "items": [
+    {
+      "id": "WRD-101-T1",
+      "title": "Location + props list for Sunrise Chai shoot",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Shoot Prep",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "RM"
+      ],
+      "due": "2026-11-17"
+    },
+    {
+      "id": "WRD-102-T1",
+      "title": "YouTube thumbnails x3 for Sunrise Oats",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-103-T1",
+      "title": "YouTube thumbnails x3 for Sunrise Oats",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "JT",
+        "SD"
+      ],
+      "due": "2026-12-04"
+    },
+    {
+      "id": "WRD-104-T1",
+      "title": "Instagram captions for Sunrise Oats reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Caption Copy",
+      "status": "client_review",
+      "priority": "urgent",
+      "owners": [
+        "MK",
+        "PS"
+      ],
+      "due": "2026-11-17"
+    },
+    {
+      "id": "WRD-105-T1",
+      "title": "Final sound mix \u00e2\u20ac\u201d Sunrise Chai 30s",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Sound Mix",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "JT"
+      ],
+      "due": "2026-11-19"
+    },
+    {
+      "id": "WRD-106-T1",
+      "title": "Storyboard v1 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-12-06"
+    },
+    {
+      "id": "WRD-107-T1",
+      "title": "Instagram captions for Sunrise Oats reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Caption Copy",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "NV",
+        "RM"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-108-T1",
+      "title": "Instagram captions for Sunrise Chai reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Caption Copy",
+      "status": "done",
+      "priority": "high",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-109-T1",
+      "title": "Storyboard v2 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "NV",
+        "RM"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-110-T1",
+      "title": "Storyboard v2 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-111-T1",
+      "title": "Export + deliver all formats for Kestrel EV",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-12-03"
+    },
+    {
+      "id": "WRD-112-T1",
+      "title": "Instagram captions for Kestrel EV reels",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Caption Copy",
+      "status": "in_progress",
+      "priority": "urgent",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-113-T1",
+      "title": "Script draft for Kestrel EV 30s film",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Script",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "NV"
+      ],
+      "due": "2026-11-25"
+    },
+    {
+      "id": "WRD-114-T1",
+      "title": "Final sound mix \u00e2\u20ac\u201d Kestrel EV 30s",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Sound Mix",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-115-T1",
+      "title": "Apply client notes on Kestrel EV cut",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Edit Feedback",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-25"
+    },
+    {
+      "id": "WRD-116-T1",
+      "title": "Apply client notes on Kestrel EV cut",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Edit Feedback",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-117-T1",
+      "title": "YouTube thumbnails x3 for Kestrel EV",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "low",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-29"
+    },
+    {
+      "id": "WRD-118-T1",
+      "title": "Storyboard v3 for Kestrel EV launch film",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Storyboard",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-119-T1",
+      "title": "Online Cut v2 \u00e2\u20ac\u201d Kestrel EV 60s",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Online Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-120-T1",
+      "title": "Location + props list for Kestrel EV shoot",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Shoot Prep",
+      "status": "blocked",
+      "priority": "low",
+      "owners": [
+        "JT",
+        "AK"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-121-T1",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-28"
+    },
+    {
+      "id": "WRD-122-T1",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-123-T1",
+      "title": "Colour grade pass for Bloom Glow hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Glow",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-19"
+    },
+    {
+      "id": "WRD-124-T1",
+      "title": "Colour grade pass for Bloom Glow hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Glow",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-125-T1",
+      "title": "Colour grade pass for Bloom Men hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "urgent",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-12-01"
+    },
+    {
+      "id": "WRD-126-T1",
+      "title": "Apply client notes on Bloom Men cut",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "low",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-127-T1",
+      "title": "Apply client notes on Bloom Men cut",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "urgent",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-128-T1",
+      "title": "Location + props list for Bloom Men shoot",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Shoot Prep",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "AK"
+      ],
+      "due": "2026-11-16"
+    },
+    {
+      "id": "WRD-129-T1",
+      "title": "YouTube thumbnails x3 for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "SD",
+        "MK"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-130-T1",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "PS"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-131-T1",
+      "title": "YouTube thumbnails x3 for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "RM"
+      ],
+      "due": "2026-11-16"
+    },
+    {
+      "id": "WRD-132-T1",
+      "title": "Instagram captions for Northwind 5G reels",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Caption Copy",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-133-T1",
+      "title": "Storyboard v2 for Northwind 5G launch film",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Storyboard",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-134-T1",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "urgent",
+      "owners": [
+        "AK",
+        "NV"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-135-T1",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-11-29"
+    },
+    {
+      "id": "WRD-136-T1",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-137-T1",
+      "title": "Location + props list for Northwind 5G shoot",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Shoot Prep",
+      "status": "client_review",
+      "priority": "high",
+      "owners": [
+        "MK",
+        "SD"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-138-T1",
+      "title": "Export + deliver all formats for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Final Delivery",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-139-T1",
+      "title": "Export + deliver all formats for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-140-T1",
+      "title": "Offline Cut v3 \u00e2\u20ac\u201d Northwind 5G 60s",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Offline Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-141-T1",
+      "title": "Location + props list for Halo Bridal shoot",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Shoot Prep",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "MK",
+        "SD"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-142-T1",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-143-T1",
+      "title": "Location + props list for Halo Bridal shoot",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Shoot Prep",
+      "status": "client_review",
+      "priority": "high",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-144-T1",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-145-T1",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "urgent",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-146-T1",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "SD",
+        "MK"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-147-T1",
+      "title": "Online Cut v2 \u00e2\u20ac\u201d Halo Bridal 60s",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Online Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-12-03"
+    },
+    {
+      "id": "WRD-148-T1",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "done",
+      "priority": "high",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-149-T1",
+      "title": "Apply client notes on Halo Bridal cut",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "urgent",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-150-T1",
+      "title": "Storyboard v3 for Halo Bridal launch film",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Storyboard",
+      "status": "done",
+      "priority": "low",
+      "owners": [
+        "RM",
+        "PS"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-101-T2",
+      "title": "Location + props list for Sunrise Chai shoot",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Shoot Prep",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "RM"
+      ],
+      "due": "2026-11-17"
+    },
+    {
+      "id": "WRD-102-T2",
+      "title": "YouTube thumbnails x3 for Sunrise Oats",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-103-T2",
+      "title": "YouTube thumbnails x3 for Sunrise Oats",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "JT",
+        "SD"
+      ],
+      "due": "2026-12-04"
+    },
+    {
+      "id": "WRD-104-T2",
+      "title": "Instagram captions for Sunrise Oats reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Caption Copy",
+      "status": "client_review",
+      "priority": "urgent",
+      "owners": [
+        "MK",
+        "PS"
+      ],
+      "due": "2026-11-17"
+    },
+    {
+      "id": "WRD-105-T2",
+      "title": "Final sound mix \u00e2\u20ac\u201d Sunrise Chai 30s",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Sound Mix",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "JT"
+      ],
+      "due": "2026-11-19"
+    },
+    {
+      "id": "WRD-106-T2",
+      "title": "Storyboard v1 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-12-06"
+    },
+    {
+      "id": "WRD-107-T2",
+      "title": "Instagram captions for Sunrise Oats reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Caption Copy",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "NV",
+        "RM"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-108-T2",
+      "title": "Instagram captions for Sunrise Chai reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Caption Copy",
+      "status": "done",
+      "priority": "high",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-109-T2",
+      "title": "Storyboard v2 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "NV",
+        "RM"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-110-T2",
+      "title": "Storyboard v2 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-111-T2",
+      "title": "Export + deliver all formats for Kestrel EV",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-12-03"
+    },
+    {
+      "id": "WRD-112-T2",
+      "title": "Instagram captions for Kestrel EV reels",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Caption Copy",
+      "status": "in_progress",
+      "priority": "urgent",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-113-T2",
+      "title": "Script draft for Kestrel EV 30s film",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Script",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "NV"
+      ],
+      "due": "2026-11-25"
+    },
+    {
+      "id": "WRD-114-T2",
+      "title": "Final sound mix \u00e2\u20ac\u201d Kestrel EV 30s",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Sound Mix",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-115-T2",
+      "title": "Apply client notes on Kestrel EV cut",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Edit Feedback",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-25"
+    },
+    {
+      "id": "WRD-116-T2",
+      "title": "Apply client notes on Kestrel EV cut",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Edit Feedback",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-117-T2",
+      "title": "YouTube thumbnails x3 for Kestrel EV",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "low",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-29"
+    },
+    {
+      "id": "WRD-118-T2",
+      "title": "Storyboard v3 for Kestrel EV launch film",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Storyboard",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-119-T2",
+      "title": "Online Cut v2 \u00e2\u20ac\u201d Kestrel EV 60s",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Online Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-120-T2",
+      "title": "Location + props list for Kestrel EV shoot",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Shoot Prep",
+      "status": "blocked",
+      "priority": "low",
+      "owners": [
+        "JT",
+        "AK"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-121-T2",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-28"
+    },
+    {
+      "id": "WRD-122-T2",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-123-T2",
+      "title": "Colour grade pass for Bloom Glow hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Glow",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-19"
+    },
+    {
+      "id": "WRD-124-T2",
+      "title": "Colour grade pass for Bloom Glow hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Glow",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-125-T2",
+      "title": "Colour grade pass for Bloom Men hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "urgent",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-12-01"
+    },
+    {
+      "id": "WRD-126-T2",
+      "title": "Apply client notes on Bloom Men cut",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "low",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-127-T2",
+      "title": "Apply client notes on Bloom Men cut",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "urgent",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-128-T2",
+      "title": "Location + props list for Bloom Men shoot",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Shoot Prep",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "AK"
+      ],
+      "due": "2026-11-16"
+    },
+    {
+      "id": "WRD-129-T2",
+      "title": "YouTube thumbnails x3 for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "SD",
+        "MK"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-130-T2",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "PS"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-131-T2",
+      "title": "YouTube thumbnails x3 for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "RM"
+      ],
+      "due": "2026-11-16"
+    },
+    {
+      "id": "WRD-132-T2",
+      "title": "Instagram captions for Northwind 5G reels",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Caption Copy",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-133-T2",
+      "title": "Storyboard v2 for Northwind 5G launch film",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Storyboard",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-134-T2",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "urgent",
+      "owners": [
+        "AK",
+        "NV"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-135-T2",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-11-29"
+    },
+    {
+      "id": "WRD-136-T2",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-137-T2",
+      "title": "Location + props list for Northwind 5G shoot",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Shoot Prep",
+      "status": "client_review",
+      "priority": "high",
+      "owners": [
+        "MK",
+        "SD"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-138-T2",
+      "title": "Export + deliver all formats for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Final Delivery",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-139-T2",
+      "title": "Export + deliver all formats for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-140-T2",
+      "title": "Offline Cut v3 \u00e2\u20ac\u201d Northwind 5G 60s",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Offline Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-141-T2",
+      "title": "Location + props list for Halo Bridal shoot",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Shoot Prep",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "MK",
+        "SD"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-142-T2",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-143-T2",
+      "title": "Location + props list for Halo Bridal shoot",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Shoot Prep",
+      "status": "client_review",
+      "priority": "high",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-144-T2",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-145-T2",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "urgent",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-146-T2",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "SD",
+        "MK"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-147-T2",
+      "title": "Online Cut v2 \u00e2\u20ac\u201d Halo Bridal 60s",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Online Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-12-03"
+    },
+    {
+      "id": "WRD-148-T2",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "done",
+      "priority": "high",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-149-T2",
+      "title": "Apply client notes on Halo Bridal cut",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "urgent",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-150-T2",
+      "title": "Storyboard v3 for Halo Bridal launch film",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Storyboard",
+      "status": "done",
+      "priority": "low",
+      "owners": [
+        "RM",
+        "PS"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-101-T3",
+      "title": "Location + props list for Sunrise Chai shoot",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Shoot Prep",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "RM"
+      ],
+      "due": "2026-11-17"
+    },
+    {
+      "id": "WRD-102-T3",
+      "title": "YouTube thumbnails x3 for Sunrise Oats",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-103-T3",
+      "title": "YouTube thumbnails x3 for Sunrise Oats",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "JT",
+        "SD"
+      ],
+      "due": "2026-12-04"
+    },
+    {
+      "id": "WRD-104-T3",
+      "title": "Instagram captions for Sunrise Oats reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Caption Copy",
+      "status": "client_review",
+      "priority": "urgent",
+      "owners": [
+        "MK",
+        "PS"
+      ],
+      "due": "2026-11-17"
+    },
+    {
+      "id": "WRD-105-T3",
+      "title": "Final sound mix \u00e2\u20ac\u201d Sunrise Chai 30s",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Sound Mix",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "JT"
+      ],
+      "due": "2026-11-19"
+    },
+    {
+      "id": "WRD-106-T3",
+      "title": "Storyboard v1 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-12-06"
+    },
+    {
+      "id": "WRD-107-T3",
+      "title": "Instagram captions for Sunrise Oats reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Caption Copy",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "NV",
+        "RM"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-108-T3",
+      "title": "Instagram captions for Sunrise Chai reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Caption Copy",
+      "status": "done",
+      "priority": "high",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-109-T3",
+      "title": "Storyboard v2 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "NV",
+        "RM"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-110-T3",
+      "title": "Storyboard v2 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-111-T3",
+      "title": "Export + deliver all formats for Kestrel EV",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-12-03"
+    },
+    {
+      "id": "WRD-112-T3",
+      "title": "Instagram captions for Kestrel EV reels",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Caption Copy",
+      "status": "in_progress",
+      "priority": "urgent",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-113-T3",
+      "title": "Script draft for Kestrel EV 30s film",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Script",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "NV"
+      ],
+      "due": "2026-11-25"
+    },
+    {
+      "id": "WRD-114-T3",
+      "title": "Final sound mix \u00e2\u20ac\u201d Kestrel EV 30s",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Sound Mix",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-115-T3",
+      "title": "Apply client notes on Kestrel EV cut",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Edit Feedback",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-25"
+    },
+    {
+      "id": "WRD-116-T3",
+      "title": "Apply client notes on Kestrel EV cut",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Edit Feedback",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-117-T3",
+      "title": "YouTube thumbnails x3 for Kestrel EV",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "low",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-29"
+    },
+    {
+      "id": "WRD-118-T3",
+      "title": "Storyboard v3 for Kestrel EV launch film",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Storyboard",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-119-T3",
+      "title": "Online Cut v2 \u00e2\u20ac\u201d Kestrel EV 60s",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Online Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-120-T3",
+      "title": "Location + props list for Kestrel EV shoot",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Shoot Prep",
+      "status": "blocked",
+      "priority": "low",
+      "owners": [
+        "JT",
+        "AK"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-121-T3",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-28"
+    },
+    {
+      "id": "WRD-122-T3",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-123-T3",
+      "title": "Colour grade pass for Bloom Glow hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Glow",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-19"
+    },
+    {
+      "id": "WRD-124-T3",
+      "title": "Colour grade pass for Bloom Glow hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Glow",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-125-T3",
+      "title": "Colour grade pass for Bloom Men hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "urgent",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-12-01"
+    },
+    {
+      "id": "WRD-126-T3",
+      "title": "Apply client notes on Bloom Men cut",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "low",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-127-T3",
+      "title": "Apply client notes on Bloom Men cut",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "urgent",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-128-T3",
+      "title": "Location + props list for Bloom Men shoot",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Shoot Prep",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "AK"
+      ],
+      "due": "2026-11-16"
+    },
+    {
+      "id": "WRD-129-T3",
+      "title": "YouTube thumbnails x3 for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "SD",
+        "MK"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-130-T3",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "PS"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-131-T3",
+      "title": "YouTube thumbnails x3 for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "RM"
+      ],
+      "due": "2026-11-16"
+    },
+    {
+      "id": "WRD-132-T3",
+      "title": "Instagram captions for Northwind 5G reels",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Caption Copy",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-133-T3",
+      "title": "Storyboard v2 for Northwind 5G launch film",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Storyboard",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-134-T3",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "urgent",
+      "owners": [
+        "AK",
+        "NV"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-135-T3",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-11-29"
+    },
+    {
+      "id": "WRD-136-T3",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-137-T3",
+      "title": "Location + props list for Northwind 5G shoot",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Shoot Prep",
+      "status": "client_review",
+      "priority": "high",
+      "owners": [
+        "MK",
+        "SD"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-138-T3",
+      "title": "Export + deliver all formats for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Final Delivery",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-139-T3",
+      "title": "Export + deliver all formats for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-140-T3",
+      "title": "Offline Cut v3 \u00e2\u20ac\u201d Northwind 5G 60s",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Offline Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-141-T3",
+      "title": "Location + props list for Halo Bridal shoot",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Shoot Prep",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "MK",
+        "SD"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-142-T3",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-143-T3",
+      "title": "Location + props list for Halo Bridal shoot",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Shoot Prep",
+      "status": "client_review",
+      "priority": "high",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-144-T3",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-145-T3",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "urgent",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-146-T3",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "SD",
+        "MK"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-147-T3",
+      "title": "Online Cut v2 \u00e2\u20ac\u201d Halo Bridal 60s",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Online Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-12-03"
+    },
+    {
+      "id": "WRD-148-T3",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "done",
+      "priority": "high",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-149-T3",
+      "title": "Apply client notes on Halo Bridal cut",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "urgent",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-150-T3",
+      "title": "Storyboard v3 for Halo Bridal launch film",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Storyboard",
+      "status": "done",
+      "priority": "low",
+      "owners": [
+        "RM",
+        "PS"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-101-T4",
+      "title": "Location + props list for Sunrise Chai shoot",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Shoot Prep",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "RM"
+      ],
+      "due": "2026-11-17"
+    },
+    {
+      "id": "WRD-102-T4",
+      "title": "YouTube thumbnails x3 for Sunrise Oats",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-103-T4",
+      "title": "YouTube thumbnails x3 for Sunrise Oats",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "JT",
+        "SD"
+      ],
+      "due": "2026-12-04"
+    },
+    {
+      "id": "WRD-104-T4",
+      "title": "Instagram captions for Sunrise Oats reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Caption Copy",
+      "status": "client_review",
+      "priority": "urgent",
+      "owners": [
+        "MK",
+        "PS"
+      ],
+      "due": "2026-11-17"
+    },
+    {
+      "id": "WRD-105-T4",
+      "title": "Final sound mix \u00e2\u20ac\u201d Sunrise Chai 30s",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Sound Mix",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "JT"
+      ],
+      "due": "2026-11-19"
+    },
+    {
+      "id": "WRD-106-T4",
+      "title": "Storyboard v1 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-12-06"
+    },
+    {
+      "id": "WRD-107-T4",
+      "title": "Instagram captions for Sunrise Oats reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Caption Copy",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "NV",
+        "RM"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-108-T4",
+      "title": "Instagram captions for Sunrise Chai reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Caption Copy",
+      "status": "done",
+      "priority": "high",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-109-T4",
+      "title": "Storyboard v2 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "NV",
+        "RM"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-110-T4",
+      "title": "Storyboard v2 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-111-T4",
+      "title": "Export + deliver all formats for Kestrel EV",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-12-03"
+    },
+    {
+      "id": "WRD-112-T4",
+      "title": "Instagram captions for Kestrel EV reels",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Caption Copy",
+      "status": "in_progress",
+      "priority": "urgent",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-113-T4",
+      "title": "Script draft for Kestrel EV 30s film",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Script",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "NV"
+      ],
+      "due": "2026-11-25"
+    },
+    {
+      "id": "WRD-114-T4",
+      "title": "Final sound mix \u00e2\u20ac\u201d Kestrel EV 30s",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Sound Mix",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-115-T4",
+      "title": "Apply client notes on Kestrel EV cut",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Edit Feedback",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-25"
+    },
+    {
+      "id": "WRD-116-T4",
+      "title": "Apply client notes on Kestrel EV cut",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Edit Feedback",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-117-T4",
+      "title": "YouTube thumbnails x3 for Kestrel EV",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "low",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-29"
+    },
+    {
+      "id": "WRD-118-T4",
+      "title": "Storyboard v3 for Kestrel EV launch film",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Storyboard",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-119-T4",
+      "title": "Online Cut v2 \u00e2\u20ac\u201d Kestrel EV 60s",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Online Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-120-T4",
+      "title": "Location + props list for Kestrel EV shoot",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Shoot Prep",
+      "status": "blocked",
+      "priority": "low",
+      "owners": [
+        "JT",
+        "AK"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-121-T4",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-28"
+    },
+    {
+      "id": "WRD-122-T4",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-123-T4",
+      "title": "Colour grade pass for Bloom Glow hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Glow",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-19"
+    },
+    {
+      "id": "WRD-124-T4",
+      "title": "Colour grade pass for Bloom Glow hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Glow",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-125-T4",
+      "title": "Colour grade pass for Bloom Men hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "urgent",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-12-01"
+    },
+    {
+      "id": "WRD-126-T4",
+      "title": "Apply client notes on Bloom Men cut",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "low",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-127-T4",
+      "title": "Apply client notes on Bloom Men cut",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "urgent",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-128-T4",
+      "title": "Location + props list for Bloom Men shoot",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Shoot Prep",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "AK"
+      ],
+      "due": "2026-11-16"
+    },
+    {
+      "id": "WRD-129-T4",
+      "title": "YouTube thumbnails x3 for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "SD",
+        "MK"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-130-T4",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "PS"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-131-T4",
+      "title": "YouTube thumbnails x3 for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "RM"
+      ],
+      "due": "2026-11-16"
+    },
+    {
+      "id": "WRD-132-T4",
+      "title": "Instagram captions for Northwind 5G reels",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Caption Copy",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-133-T4",
+      "title": "Storyboard v2 for Northwind 5G launch film",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Storyboard",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-134-T4",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "urgent",
+      "owners": [
+        "AK",
+        "NV"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-135-T4",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-11-29"
+    },
+    {
+      "id": "WRD-136-T4",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-137-T4",
+      "title": "Location + props list for Northwind 5G shoot",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Shoot Prep",
+      "status": "client_review",
+      "priority": "high",
+      "owners": [
+        "MK",
+        "SD"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-138-T4",
+      "title": "Export + deliver all formats for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Final Delivery",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-139-T4",
+      "title": "Export + deliver all formats for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-140-T4",
+      "title": "Offline Cut v3 \u00e2\u20ac\u201d Northwind 5G 60s",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Offline Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-141-T4",
+      "title": "Location + props list for Halo Bridal shoot",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Shoot Prep",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "MK",
+        "SD"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-142-T4",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-143-T4",
+      "title": "Location + props list for Halo Bridal shoot",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Shoot Prep",
+      "status": "client_review",
+      "priority": "high",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-144-T4",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-145-T4",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "urgent",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-146-T4",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "SD",
+        "MK"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-147-T4",
+      "title": "Online Cut v2 \u00e2\u20ac\u201d Halo Bridal 60s",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Online Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-12-03"
+    },
+    {
+      "id": "WRD-148-T4",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "done",
+      "priority": "high",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-149-T4",
+      "title": "Apply client notes on Halo Bridal cut",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "urgent",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-150-T4",
+      "title": "Storyboard v3 for Halo Bridal launch film",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Storyboard",
+      "status": "done",
+      "priority": "low",
+      "owners": [
+        "RM",
+        "PS"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-101-T5",
+      "title": "Location + props list for Sunrise Chai shoot",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Shoot Prep",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "RM"
+      ],
+      "due": "2026-11-17"
+    },
+    {
+      "id": "WRD-102-T5",
+      "title": "YouTube thumbnails x3 for Sunrise Oats",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-103-T5",
+      "title": "YouTube thumbnails x3 for Sunrise Oats",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "JT",
+        "SD"
+      ],
+      "due": "2026-12-04"
+    },
+    {
+      "id": "WRD-104-T5",
+      "title": "Instagram captions for Sunrise Oats reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Caption Copy",
+      "status": "client_review",
+      "priority": "urgent",
+      "owners": [
+        "MK",
+        "PS"
+      ],
+      "due": "2026-11-17"
+    },
+    {
+      "id": "WRD-105-T5",
+      "title": "Final sound mix \u00e2\u20ac\u201d Sunrise Chai 30s",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Sound Mix",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "JT"
+      ],
+      "due": "2026-11-19"
+    },
+    {
+      "id": "WRD-106-T5",
+      "title": "Storyboard v1 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-12-06"
+    },
+    {
+      "id": "WRD-107-T5",
+      "title": "Instagram captions for Sunrise Oats reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Caption Copy",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "NV",
+        "RM"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-108-T5",
+      "title": "Instagram captions for Sunrise Chai reels",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Chai",
+      "type": "Caption Copy",
+      "status": "done",
+      "priority": "high",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-109-T5",
+      "title": "Storyboard v2 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "NV",
+        "RM"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-110-T5",
+      "title": "Storyboard v2 for Sunrise Oats launch film",
+      "client": "Sunrise Foods",
+      "brand": "Sunrise Oats",
+      "type": "Storyboard",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-111-T5",
+      "title": "Export + deliver all formats for Kestrel EV",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-12-03"
+    },
+    {
+      "id": "WRD-112-T5",
+      "title": "Instagram captions for Kestrel EV reels",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Caption Copy",
+      "status": "in_progress",
+      "priority": "urgent",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-113-T5",
+      "title": "Script draft for Kestrel EV 30s film",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Script",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "NV"
+      ],
+      "due": "2026-11-25"
+    },
+    {
+      "id": "WRD-114-T5",
+      "title": "Final sound mix \u00e2\u20ac\u201d Kestrel EV 30s",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Sound Mix",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-115-T5",
+      "title": "Apply client notes on Kestrel EV cut",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Edit Feedback",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-25"
+    },
+    {
+      "id": "WRD-116-T5",
+      "title": "Apply client notes on Kestrel EV cut",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Edit Feedback",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-117-T5",
+      "title": "YouTube thumbnails x3 for Kestrel EV",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "low",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-29"
+    },
+    {
+      "id": "WRD-118-T5",
+      "title": "Storyboard v3 for Kestrel EV launch film",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Storyboard",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-119-T5",
+      "title": "Online Cut v2 \u00e2\u20ac\u201d Kestrel EV 60s",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Online Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-120-T5",
+      "title": "Location + props list for Kestrel EV shoot",
+      "client": "Kestrel Motors",
+      "brand": "Kestrel EV",
+      "type": "Shoot Prep",
+      "status": "blocked",
+      "priority": "low",
+      "owners": [
+        "JT",
+        "AK"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-121-T5",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-28"
+    },
+    {
+      "id": "WRD-122-T5",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-123-T5",
+      "title": "Colour grade pass for Bloom Glow hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Glow",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-19"
+    },
+    {
+      "id": "WRD-124-T5",
+      "title": "Colour grade pass for Bloom Glow hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Glow",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "normal",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-125-T5",
+      "title": "Colour grade pass for Bloom Men hero film",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Colour Grade",
+      "status": "client_review",
+      "priority": "urgent",
+      "owners": [
+        "NV"
+      ],
+      "due": "2026-12-01"
+    },
+    {
+      "id": "WRD-126-T5",
+      "title": "Apply client notes on Bloom Men cut",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "low",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-127-T5",
+      "title": "Apply client notes on Bloom Men cut",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "urgent",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-128-T5",
+      "title": "Location + props list for Bloom Men shoot",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Shoot Prep",
+      "status": "blocked",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "AK"
+      ],
+      "due": "2026-11-16"
+    },
+    {
+      "id": "WRD-129-T5",
+      "title": "YouTube thumbnails x3 for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "SD",
+        "MK"
+      ],
+      "due": "2026-11-21"
+    },
+    {
+      "id": "WRD-130-T5",
+      "title": "Export + deliver all formats for Bloom Men",
+      "client": "Bloom Skincare",
+      "brand": "Bloom Men",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK",
+        "PS"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-131-T5",
+      "title": "YouTube thumbnails x3 for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Thumbnail",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "RM"
+      ],
+      "due": "2026-11-16"
+    },
+    {
+      "id": "WRD-132-T5",
+      "title": "Instagram captions for Northwind 5G reels",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Caption Copy",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-133-T5",
+      "title": "Storyboard v2 for Northwind 5G launch film",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Storyboard",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-134-T5",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "urgent",
+      "owners": [
+        "AK",
+        "NV"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-135-T5",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-11-29"
+    },
+    {
+      "id": "WRD-136-T5",
+      "title": "Apply client notes on Northwind 5G cut",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "high",
+      "owners": [
+        "PS"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-137-T5",
+      "title": "Location + props list for Northwind 5G shoot",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Shoot Prep",
+      "status": "client_review",
+      "priority": "high",
+      "owners": [
+        "MK",
+        "SD"
+      ],
+      "due": "2026-11-30"
+    },
+    {
+      "id": "WRD-138-T5",
+      "title": "Export + deliver all formats for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Final Delivery",
+      "status": "done",
+      "priority": "normal",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-139-T5",
+      "title": "Export + deliver all formats for Northwind 5G",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Final Delivery",
+      "status": "todo",
+      "priority": "high",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-140-T5",
+      "title": "Offline Cut v3 \u00e2\u20ac\u201d Northwind 5G 60s",
+      "client": "Northwind Telecom",
+      "brand": "Northwind 5G",
+      "type": "Offline Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-141-T5",
+      "title": "Location + props list for Halo Bridal shoot",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Shoot Prep",
+      "status": "todo",
+      "priority": "low",
+      "owners": [
+        "MK",
+        "SD"
+      ],
+      "due": "2026-11-27"
+    },
+    {
+      "id": "WRD-142-T5",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-143-T5",
+      "title": "Location + props list for Halo Bridal shoot",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Shoot Prep",
+      "status": "client_review",
+      "priority": "high",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-20"
+    },
+    {
+      "id": "WRD-144-T5",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "MK"
+      ],
+      "due": "2026-12-02"
+    },
+    {
+      "id": "WRD-145-T5",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "urgent",
+      "owners": [
+        "SD"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-146-T5",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "todo",
+      "priority": "normal",
+      "owners": [
+        "SD",
+        "MK"
+      ],
+      "due": "2026-11-18"
+    },
+    {
+      "id": "WRD-147-T5",
+      "title": "Online Cut v2 \u00e2\u20ac\u201d Halo Bridal 60s",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Online Cut",
+      "status": "in_progress",
+      "priority": "normal",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-12-03"
+    },
+    {
+      "id": "WRD-148-T5",
+      "title": "YouTube thumbnails x3 for Halo Bridal",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Thumbnail",
+      "status": "done",
+      "priority": "high",
+      "owners": [
+        "AK"
+      ],
+      "due": "2026-11-22"
+    },
+    {
+      "id": "WRD-149-T5",
+      "title": "Apply client notes on Halo Bridal cut",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Edit Feedback",
+      "status": "in_progress",
+      "priority": "urgent",
+      "owners": [
+        "JT"
+      ],
+      "due": "2026-11-23"
+    },
+    {
+      "id": "WRD-150-T5",
+      "title": "Storyboard v3 for Halo Bridal launch film",
+      "client": "Halo Jewellers",
+      "brand": "Halo Bridal",
+      "type": "Storyboard",
+      "status": "done",
+      "priority": "low",
+      "owners": [
+        "RM",
+        "PS"
+      ],
+      "due": "2026-11-20"
+    }
+  ]
+}
